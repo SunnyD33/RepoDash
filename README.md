@@ -39,8 +39,8 @@ A powerful, interactive dashboard that visualizes GitHub repository statistics a
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/github-analytics-dashboard.git
-cd github-analytics-dashboard/backend
+git clone https://github.com/SunnyD33/RepoDash.git
+cd RepoDash/backend
 
 # Create virtual environment
 python -m venv venv
