@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 
+from api.repo_route import router as repo_router
+
 app = FastAPI(
     title="RepoDash",
     description="GitHub Repository Analytics Dashboard",
@@ -26,6 +28,8 @@ async def health_check():
 
     return {"status": "healthy", "version": "0.1.0"}
 
+
+app.include_router(repo_router)
 
 if __name__ == "__main__":
     import uvicorn
