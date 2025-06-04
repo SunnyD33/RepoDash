@@ -20,7 +20,6 @@ A powerful, interactive dashboard that visualizes GitHub repository statistics a
 
 ### Backend
 - [FastAPI](https://fastapi.tiangolo.com/) - High-performance API framework
-- [PyGithub](https://github.com/PyGithub/PyGithub) - GitHub API wrapper for Python
 - [Pandas](https://pandas.pydata.org/) - Data processing and analysis
 
 ### Frontend
