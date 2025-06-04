@@ -158,4 +158,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Developed by [Your Name](https://yourwebsite.com) - [@yourusername](https://github.com/yourusername)
+Developed by Quincy Williams - [@SunnyD33](https://github.com/SunnyD33)
