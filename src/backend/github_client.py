@@ -73,8 +73,8 @@ class GitHubClient:
         except OSError as error:
             logging.warning(f"Caching failed {error}")
 
-    # GET endpoint
-    def get(self, endpoint):
+    # GET endpoint helper function
+    def __get(self, endpoint):
         url = f"{self.base_url}{endpoint}"
 
         # Check if the endpoint was already requested at some point and cached
@@ -91,6 +91,7 @@ class GitHubClient:
             return self._load_from_cache(cache_filepath)
         else:
             logging.info("File not cached or is not valid")
+            logging.info("Request sent to GitHub API")
 
         try:
             response = requests.get(url, headers=self.headers)
@@ -140,5 +141,18 @@ class GitHubClient:
         except requests.exceptions.RequestException as e:
             raise Exception(f"GitHub API error: {str(e)}")
 
+    # repo endpoint
     def get_repository(self, owner, repo):
-        return self.get(f"/repos/{owner}/{repo}")
+        return self.__get(f"/repos/{owner}/{repo}")
+
+    # language endpoint
+    def get_languages(self, owner, repo):
+        return self.__get(f"/repos/{owner}/{repo}/languages")
+
+    # commit activity endpoint
+    def get_commit_activity(self, owner, repo):
+        return self.__get(f"/repos/{owner}/{repo}/stats/commit_activity")
+
+    # contributor endpoint
+    def get_contributors(self, owner, repo):
+        return self.__get(f"/repos/{owner}/{repo}/stats/contributors")
