@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from api.repo_route import router as repo_router
+from api.repo_routes import router as repo_router
 
 app = FastAPI(
     title="RepoDash",
