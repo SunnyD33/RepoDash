@@ -1,0 +1,91 @@
+.chart-svg {
+    filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.04))
+        drop-shadow(0 4px 3px rgba(0, 0, 0, 0.1)); /* drop-shadow-lg */
+}
+
+.chart-container {
+    background-color: white;
+    border-radius: 8px; /* rounded-lg equivalent */
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg equivalent */
+    padding: 24px; /* p-6 equivalent */
+}
+
+.tooltip {
+    position: absolute;
+    background-color: #1f2937;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    pointer-events: none;
+    z-index: 10;
+    font-size: 14px;
+    font-weight: 500;
+    transform: translate(-50%, -100%);
+}
+
+.tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid #1f2937;
+}
+
+.tooltip-arrow {
+    position: absolute;
+    top: 100%; /* Position below tooltip */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid #1f2937; /* Same as tooltip background */
+}
+
+.legend-container {
+    margin-top: 24px; /* mt-6 */
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center; /* justify-center */
+    gap: 24px; /* space-x-6 */
+}
+
+.legend-item {
+    display: flex;
+    align-items: center; /* items-center */
+}
+
+.legend-color-box {
+    width: 16px; /* w-4 */
+    height: 16px; /* h-4 */
+    border-radius: 4px; /* rounded */
+    margin-right: 8px; /* mr-2 */
+}
+
+.legend-color-stars {
+    background-color: #fbbf24; /* bg-yellow-400 */
+}
+
+.legend-color-forks {
+    background-color: #10b981; /* bg-green-500 */
+}
+
+.legend-color-watchers {
+    background-color: #3b82f6; /* bg-blue-500 */
+}
+
+.legend-text {
+    font-size: 14px; /* text-sm */
+    font-weight: 500; /* font-medium */
+}
