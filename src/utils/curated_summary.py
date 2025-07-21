@@ -15,6 +15,8 @@ class CuratedSummary:
         )
         size = rawGitHubData["size"]
         is_fork = rawGitHubData["fork"]
+        parentExist = rawGitHubData.get("parent")
+        parentName = parentExist.get("full_name") if parentExist else None
 
         # Data for popularity group
         star_ratings = rawGitHubData["stargazers_count"]
@@ -34,6 +36,7 @@ class CuratedSummary:
             "license": license,
             "size": size,
             "is_fork": is_fork,
+            "parent": parentName,
         }
 
         popularity_group = {
