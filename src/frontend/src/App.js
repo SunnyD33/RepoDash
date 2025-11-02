@@ -5,6 +5,9 @@ import "./App.css";
 import PopularityChart from "./Components/Popularity-Chart";
 import ErrorBoundary from "./ErrorBoundary";
 
+const API_URL =
+  process.env.REACT_APP_API_URL || "https://repodash-backend.onrender.com";
+
 function App() {
   // State to store repository data
   const [repoData, setRepoData] = useState(null);
@@ -52,11 +55,11 @@ function App() {
     setError(null);
     setLoading(true);
 
-    const baseUrl = "http://localhost:8000";
+    //const baseUrl = "http://localhost:8000";
     const repoOwnerName = formData.get("repo-owner-name");
     const endpoint = `/api/repo/${repoOwnerName}`;
     let splitRepoString = repoOwnerName.split("/");
-    const fullUrl = baseUrl + endpoint;
+    const fullUrl = API_URL + endpoint;
     console.log("URL called:", fullUrl);
 
     const repoOwnerNameValue = splitRepoString[0];
