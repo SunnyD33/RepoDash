@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -9,9 +11,14 @@ app = FastAPI(
     version="0.1.0",
 )
 
+# Get allowed origins from environment variable or use defaults
+ALLOWED_ORIGINS = os.getenv(
+    "ALLOWED_ORIGINS", "http://localhost:3000,http://localhost:5173"
+).split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # React development server
+    allow_origins=ALLOWED_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -24,7 +31,6 @@ async def root():
     """
     Root endpoint
     """
-
     return {"message": "Welcome to RepoDash!", "status": "online"}
 
 
@@ -34,7 +40,6 @@ async def health_check():
     """
     Health check endpoint to verify that the API is running properly
     """
-
     return {"status": "healthy", "version": "0.1.0"}
 
 
