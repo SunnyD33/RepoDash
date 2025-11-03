@@ -110,7 +110,7 @@ function App() {
     <div className="App">
       <h1 className="App-title">RepoDash</h1>
       <form className="Repo-Search-Form-Container" action={getRepoData}>
-        <input name="repo-owner-name" />
+        <input name="repo-owner-name" placeholder="e.g. facebook/react" />
         <button type="submit">Show Repo Analytics</button>
       </form>
 
