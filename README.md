@@ -4,7 +4,7 @@
 
 A powerful, interactive dashboard that visualizes GitHub repository statistics and development patterns. This tool provides insights into code activity, contributor dynamics, and language distributions to help developers better understand their projects.
 
-![Dashboard Preview](https://repo-dash.vercel.app)
+[Dashboard Preview](https://repo-dash.vercel.app)
 
 ## 🚀 Features
 
