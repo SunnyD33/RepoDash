@@ -4,7 +4,7 @@
 
 A powerful, interactive dashboard that visualizes GitHub repository statistics and development patterns. This tool provides insights into code activity, contributor dynamics, and language distributions to help developers better understand their projects.
 
-![Dashboard Preview](https://via.placeholder.com/800x450?text=GitHub+Analytics+Dashboard)
+![Dashboard Preview](https://repo-dash.vercel.app/)
 
 ## 🚀 Features
 
@@ -79,16 +79,7 @@ The application will be available at `http://localhost:3000`
 
 ## 🖼️ Screenshots
 
-<table>
-  <tr>
-    <td><img src="https://via.placeholder.com/400x225?text=Commit+Activity" alt="Commit Activity" /></td>
-    <td><img src="https://via.placeholder.com/400x225?text=Language+Distribution" alt="Language Distribution" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://via.placeholder.com/400x225?text=Contributor+Network" alt="Contributor Network" /></td>
-    <td><img src="https://via.placeholder.com/400x225?text=Pull+Request+Analytics" alt="PR Analytics" /></td>
-  </tr>
-</table>
+Images coming soon!
 
 ## 🛠️ API Documentation
 
@@ -120,7 +111,7 @@ npm test
 
 ## 📝 Design Decisions
 
-- **Caching Strategy**: The application implements file-based caching to minimize GitHub API calls and avoid rate limiting issues. Cache entries expire after one hour to balance freshness and performance.
+- **Caching Strategy**: The application implements file-based caching to minimize GitHub API calls and avoid rate limiting issues. Cache entries expire after four hours to balance freshness and performance.
 
 - **Data Processing Architecture**: Raw GitHub API data is transformed through a dedicated statistics processor, converting API responses into visualization-ready formats optimized for frontend rendering.
 
